@@ -8,20 +8,13 @@ void digit_count() {
     (void)digits;
 }
 
-void shift_right() {
-    unsigned int n = 256u;
-    unsigned int shifted = n >> 3;
-    (void)shifted;
-}
-
 extern "C" int eager_ember();
-extern "C" void swift_ember();
-extern "C" void noble_grove();
+extern "C" void sable_prism();
+extern "C" void prime_maple();
 
 int main() {
     digit_count();
-    shift_right();
-    swift_ember();
-    noble_grove();
+    sable_prism();
+    prime_maple();
     return eager_ember();
 }
